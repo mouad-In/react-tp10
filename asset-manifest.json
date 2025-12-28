@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mouad-In/react-tp10.git/static/css/main.377f6b38.css",
+    "main.js": "/mouad-In/react-tp10.git/static/js/main.83f1bde8.js",
+    "index.html": "/mouad-In/react-tp10.git/index.html",
+    "main.377f6b38.css.map": "/mouad-In/react-tp10.git/static/css/main.377f6b38.css.map",
+    "main.83f1bde8.js.map": "/mouad-In/react-tp10.git/static/js/main.83f1bde8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.377f6b38.css",
+    "static/js/main.83f1bde8.js"
+  ]
+}
